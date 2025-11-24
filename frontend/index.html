@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Basic management panel</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>Basic management panel</h1>
+
+        <section>
+            <h2>1- Subir archivo (CSV/JPG, máx 15MB)</h2>
+            <form id="uploadForm" action="../backend/upload.php" method="POST" enctype="multipart/form-data">
+                <input type="file" name="archivo" id="archivo">
+                <button type="submit">Subir</button>
+            </form>
+            <p id="uploadMsg"></p>
+            </section>
+
+            <hr>
+
+            <section>
+            <h2>2- Distribuciones Linux</h2>
+
+            <div>
+                <button id="btnTodas">Mostrar todas</button>
+            </div>
+
+            <div>
+                <h3>Buscar por ID</h3>
+                <input type="number" id="buscarId" placeholder="ID (1-10)">
+                <button id="btnPorId">Buscar</button>
+            </div>
+
+            <div>
+                <h3>Buscar por Nombre</h3>
+                <input type="text" id="buscarNombre" placeholder="Ej: Ubuntu">
+                <button id="btnPorNombre">Buscar</button>
+            </div>
+
+            <div id="resultado"></div>
+        </section>
+
+        <script src="app.js"></script>
+    </body>
+</html>
